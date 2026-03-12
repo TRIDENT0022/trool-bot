@@ -1,4 +1,5 @@
-# Troll Chatbot Training troolbot.netlify.app
+troolbot.netlify.app
+# Troll Chatbot Training 
 
 A complete training pipeline for fine-tuning language models to create a witty, sarcastic troll chatbot.
 
